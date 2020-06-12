@@ -15,7 +15,7 @@ The given input file was sample.txt.
 
 Java Program:
 
-![](https://github.com/bharaniy/BigDataProgramming/blob/master/ICP2/Documentation/wordcount_java.PNG
+![](https://github.com/bharaniy/BigDataProgramming/blob/master/ICP2/Documentation/wordcount_java.PNG)
 
 Output:
 ![](https://github.com/bharaniy/BigDataProgramming/blob/master/ICP2/Documentation/output.PNG)
