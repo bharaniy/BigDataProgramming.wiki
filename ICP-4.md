@@ -17,7 +17,10 @@ Hive is a data warehousing system used to store structured data on Hadoop file s
 
 ### Distribute by:
 ![](https://github.com/bharaniy/BigDataProgramming/blob/master/ICP%204/Documentation/distribute_by.PNG)
-Cluster by and distribute by are same as sort by except they are run on reducers. The main difference between cluster by and distribute by is that cluster by sorts the results and distribute by doesnt sort.
+Cluster by and distribute by are same as sort by except they are run on reducers. The main difference between cluster by and distribute by is that cluster by sorts the results and distribute by does not sort.
+
+### List all distributors who have this difference, along with the year and the difference which they have in that year.
+![](https://github.com/bharaniy/BigDataProgramming/blob/master/ICP%204/Documentation/1_conditions.PNG)
 
 ### 2)Create Hive Tables and Perform Queries for Use Case based on Olympics Data
 
