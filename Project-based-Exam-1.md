@@ -36,7 +36,7 @@ A dynamic array list was created and the function is to add on to the list for t
 
 ![](https://github.com/bharaniy/BigDataProgramming/blob/master/Project-Exam/Documentation/2_redcuer.PNG)
 
-Output:
+### Output:
 ![](https://github.com/bharaniy/BigDataProgramming/blob/master/Project-Exam/Documentation/hue_output1.PNG)
 ### Top 10 rated videos:
 
