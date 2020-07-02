@@ -1,7 +1,7 @@
 # Project based Exam -1, Big Data Programming
-## Hadoop
+## Hadoop, HDFS, Map Reduce, Hive and Solr
 
-### Team Members:
+### Team Members: Team 4
 * Bharani Yellanki
 * Bhavya Rao
 * Sahithya Gadde
@@ -9,7 +9,7 @@
 
 ### Question 1) Implement MapReduce algorithm for finding Facebook common friends problem and run the MapReduce job on Apache Hadoop.
 
-We first take a list ofa persons friends list. The friend's list is sent sorted to the friends of two persons in the alphabetical order. While mapping, the two friends are the key and their mutual friends are considered as a value pair. The reducer output would be the friends sorted in the alphabetical order. 
+We first take a list of a persons friends list. The friend's list is sent sorted to the friends of two persons in the alphabetical order. While mapping, the two friends are the key and their mutual friends are considered as a value pair. The reducer output would be the friends sorted in the alphabetical order. 
 Every line will be distributed to cluster and each line will be an argument to a mapper during the split phase.
 The mapper class reads the input from main and splist the lines of input with delimiter “=>” and saves it into an array of type string.
 
@@ -190,7 +190,9 @@ Load data into the table.
 
 ![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/lab-1/Screen%20Shot%202020-07-01%20at%203.18.46%20PM.png)
 
-[WIKI link of teammate for Question 3](https://github.com/sahithyagadde/Big-Data-Programming/wiki/Lab-1)
+[WIKI link of teammate for Question 3-Hive](https://github.com/sahithyagadde/Big-Data-Programming/wiki/Lab-1)
+
+[WIKI link of teammate for Question 3-Solr](https://github.com/AneeshAnne/BDP/wiki/LAB1)
 
 
 
