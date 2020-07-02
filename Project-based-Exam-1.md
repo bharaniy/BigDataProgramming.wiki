@@ -91,51 +91,50 @@ Visualizing the output using HUE:
 ### Question 3)Perform 10 intuitive questions in Dataset (e.g.: pattern recognition, topic discussion, most important terms, etc) in HIVE:
 We have chosen the Super Heroes Dataset which was provided.
 
-![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/lab-1/Screen%20Shot%202020-07-01%20at%203.26.55%20PM.png)
+
+![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/lab-1/Screen%20Shot%202020-07-01%20at%208.19.15%20PM.png)
+
+![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/lab-1/Screen%20Shot%202020-07-01%20at%208.18.57%20PM.png)
 
 1. Avg weight of male superheroes.
 
-![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/lab-1/Screen%20Shot%202020-07-01%20at%203.30.06%20PM.png)
+![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/lab-1/Screen%20Shot%202020-07-01%20at%207.43.38%20PM.png)
 
 2.Name of the superhero and the sum of their heights and group by name.
 
-![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/lab-1/Screen%20Shot%202020-07-01%20at%203.27.28%20PM.png)
-
-![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/lab-1/Screen%20Shot%202020-07-01%20at%203.27.48%20PM.png)
+![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/lab-1/Screen%20Shot%202020-07-01%20at%203.18.32%20PM.png)
 
 3. Substring of the name column and the corresponding gender of the superhero.
 
-![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/lab-1/Screen%20Shot%202020-07-01%20at%203.29.04%20PM.png)
+![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/lab-1/Screen%20Shot%202020-07-01%20at%203.18.56%20PM.png)
 
 4. Unique names of the superheroes.
 
-![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/lab-1/Screen%20Shot%202020-07-01%20at%203.29.13%20PM.png)
-
-![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/lab-1/Screen%20Shot%202020-07-01%20at%203.29.32%20PM.png)
+![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/lab-1/Screen%20Shot%202020-07-01%20at%203.19.17%20PM.png)
 
 5. Concatenate the hair color and the height of the superhero.
 
-![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/lab-1/Screen%20Shot%202020-07-01%20at%203.30.22%20PM.png)
+![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/lab-1/Screen%20Shot%202020-07-01%20at%203.19.38%20PM.png)
 
 6. Superhero id and the publisher where publisher name is of the pattern Dark Horse Comics.
 
-![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/lab-1/Screen%20Shot%202020-07-01%20at%203.28.12%20PM.png)
+![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/lab-1/Screen%20Shot%202020-07-01%20at%203.19.57%20PM.png)
 
 7.Max weight.
 
-![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/lab-1/Screen%20Shot%202020-07-01%20at%203.28.28%20PM.png)
+![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/lab-1/Screen%20Shot%202020-07-01%20at%207.35.54%20PM.png)
 
 8.Check if there is a superhero who is a male with id 12.
 
-![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/lab-1/Screen%20Shot%202020-07-01%20at%203.28.37%20PM.png)
+![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/lab-1/Screen%20Shot%202020-07-01%20at%203.19.48%20PM.png)
 
 9. Count of females who have a hair color blond.
 
-![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/lab-1/Screen%20Shot%202020-07-01%20at%203.28.53%20PM.png)
+![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/lab-1/Screen%20Shot%202020-07-01%20at%203.19.06%20PM.png)
 
 10. Publisher with hair color black.
 
-![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/lab-1/Screen%20Shot%202020-07-01%20at%203.29.53%20PM.png)
+![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/lab-1/Screen%20Shot%202020-07-01%20at%203.18.46%20PM.png)
 
 ### Solr
 An instance dir and collection is created 'superhero'.
