@@ -1,6 +1,12 @@
 # Project based Exam -1, Big Data Programming
 ## Hadoop
 
+### Team Members:
+* Bharani Yellanki
+* Bhavya Rao
+* Sahithya Gadde
+* Aneesh Anne
+
 ### Question 1) Implement MapReduce algorithm for finding Facebook common friends problem and run the MapReduce job on Apache Hadoop.
 
 We first take a list ofa persons friends list. The friend's list is sent sorted to the friends of two persons in the alphabetical order. While mapping, the two friends are the key and their mutual friends are considered as a value pair. The reducer output would be the friends sorted in the alphabetical order. 
