@@ -42,7 +42,24 @@ I have implemented this using the dataset provided.
 ### Output:
 ![](https://github.com/bharaniy/BigDataProgramming/blob/master/Project-Exam%202/Documentation/output2.PNG)
 
-## Part 2:
+## Part 3:
+Objective : Spark Streaming which is used to perform Word-Count on Twitter Data through Spark.
+Twitter Data is gather through tweepy package of python. The tweets are collected in A JSON format based on the keyword we specify. Our teammate has done the tweets collection of keyword 'Sports'. 
+A developer account is needed and an API is required to collect tweets. 
+
+### Input Code:
+![](https://github.com/AneeshAnne/BDP/blob/master/lab%202/Documentation/2.PNG)
+
+![](https://github.com/AneeshAnne/BDP/blob/master/lab%202/Documentation/3.PNG)
+
+### Output:
+![](https://github.com/AneeshAnne/BDP/blob/master/lab%202/Documentation/4.PNG)
+
+![](https://github.com/AneeshAnne/BDP/blob/master/lab%202/Documentation/5.PNG)
+
+![](https://github.com/AneeshAnne/BDP/blob/master/lab%202/Documentation/6.PNG)
+
+## Part 4:
 
 ### Objective:
 Graph Theory and processing define relationships different nodes and edges in real world such example is between users and products.Page rank is a an algorithm used to determine these relationships.
