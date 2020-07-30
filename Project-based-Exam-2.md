@@ -1,10 +1,11 @@
 # Project Based Exam 2
 
 ### Team Members:
-Bharani Yellanki
-Aneesh Anne
-Sahithya Gadde
-Bhavya sri 
+
+* Bharani Yellanki
+* Aneesh Anne
+* Sahithya Gadde
+* Bhavya sri 
 
 Apache Spark: It is an open-source distributed general-purpose cluster-computing framework. Spark is mainly used for programming entire clusters with implicit data parallelism and fault tolerance. It was developed at the University of California, Berkeley's AMPLab.
 
