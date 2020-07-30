@@ -28,7 +28,19 @@ In the reducer class, the output from the mapper is which is key value pairs wil
 ![](https://github.com/bharaniy/BigDataProgramming/blob/master/Project-Exam%202/Documentation/code2.PNG)
 
 In the main class,the mapper and the reducer calls are present and the creation of output folders. 
-I have implemented this using the dataset provided. Below are the outputs:
+I have implemented this using the dataset provided.
+
+### Input:
+![](https://github.com/bharaniy/BigDataProgramming/blob/master/Project-Exam%202/Documentation/input1.PNG)
+
+### Output:
+![](https://github.com/bharaniy/BigDataProgramming/blob/master/Project-Exam%202/Documentation/outputnumbers.PNG)
+
+### Input:
+![](https://github.com/bharaniy/BigDataProgramming/blob/master/Project-Exam%202/Documentation/input2.PNG)
+
+### Output:
+![](https://github.com/bharaniy/BigDataProgramming/blob/master/Project-Exam%202/Documentation/output2.PNG)
 
 
 
