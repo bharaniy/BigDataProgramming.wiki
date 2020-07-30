@@ -42,6 +42,37 @@ I have implemented this using the dataset provided.
 ### Output:
 ![](https://github.com/bharaniy/BigDataProgramming/blob/master/Project-Exam%202/Documentation/output2.PNG)
 
+## Part 2:
+
+### Objective:
+Graph Theory and processing define relationships different nodes and edges in real world such example is between users and products.Page rank is a an algorithm used to determine these relationships.
+
+DataSet Source  : https://www.kaggle.com/stkbailey/nashville-meetup
+
+A Spark project is created and dataframes are created by performing import operation of edges and metagroups csv files.
+
+![](https://github.com/Sbhavyarao/BigDataProgramming/blob/master/Lab2/Images/1.PNG)
+
+Edges and Vertices are created.
+
+![](https://github.com/Sbhavyarao/BigDataProgramming/blob/master/Lab2/Images/2.PNG)
+
+### Page rank algorithm:
+Page rank is done on 'id'. The ids and their corresponding ranks are displayed. 
+
+![](https://github.com/Sbhavyarao/BigDataProgramming/blob/master/Lab2/Images/3.PNG)
+
+![](https://github.com/Sbhavyarao/BigDataProgramming/blob/master/Lab2/Images/4.PNG)
+
+![](https://github.com/Sbhavyarao/BigDataProgramming/blob/master/Lab2/Images/5.PNG)
+
+![](https://github.com/Sbhavyarao/BigDataProgramming/blob/master/Lab2/Images/6.PNG)
+
+![](https://github.com/Sbhavyarao/BigDataProgramming/blob/master/Lab2/Images/7.PNG)
+
+b) Page rank is essential since it provides us with the insights of ranking of vertices in a graph and which vertices have the most edges.
+
+
 
 
 
